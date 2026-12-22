@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidad / Privacy Policy — CHAMBA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a class="brand" href="index.html"><span>CHAMBA</span> · Snow Creativo</a>
+        <nav>
+          <a href="index.html">Inicio</a>
+          <a class="active" href="privacy.html">Política de Privacidad / Privacy Policy</a>
+          <a href="data-deletion.html">Eliminación de Datos / Data Deletion</a>
+        </nav>
+      </header>
+
+      <article class="card">
+        <span class="pill">Última actualización / Last updated: 22 de diciembre de 2026</span>
+        <h1>Política de Privacidad — CHAMBA</h1>
+        <p class="muted">
+          Operador / Data Controller: <strong>Snow Creativo</strong> (Ricardo) ·
+          Contacto: <a href="mailto:snowcreativo@gmail.com" style="color: #8cc2ff">snowcreativo@gmail.com</a>
+        </p>
+        <p><a href="#english-version" style="color: #8cc2ff">Read English version below ↓</a></p>
+
+        <h2>1. Qué es CHAMBA</h2>
+        <p>
+          <strong>CHAMBA</strong> es una aplicación personal de productividad, monitoreo social y
+          prevención de fraude desarrollada para <strong>Snow Creativo</strong>. Su finalidad es
+          permitir al usuario autenticado consultar mediante la <strong>Meta Threads API oficial</strong>
+          publicaciones públicas en las que terceros solicitan abiertamente servicios de diseño gráfico,
+          filtrar posibles estafas mediante <strong>CHAMBA SHIELD</strong> y gestionar respuestas
+          exclusivamente de forma manual.
+        </p>
+
+        <h2>2. Datos que recopilamos y consultamos</h2>
+        <p>CHAMBA accede únicamente a los datos estrictamente autorizados mediante OAuth 2.0:</p>
+        <ul>
+          <li>
+            <strong><code>threads_basic</code>:</strong> identificador de usuario en Threads, nombre de
+            usuario, nombre visible, biografía pública y foto de perfil del usuario autenticado.
+          </li>
+          <li>
+            <strong><code>threads_keyword_search</code>:</strong> texto público, fecha de publicación,
+            tipo de medio, enlace permanente (<code>permalink</code>) y nombre de usuario público de
+            publicaciones que coinciden con las palabras clave configuradas.
+          </li>
+          <li>
+            <strong><code>threads_profile_discovery</code>:</strong> información estrictamente pública
+            de perfiles elegibles según las reglas de Meta (nombre de usuario, biografía pública,
+            insignia de verificación y métricas públicas agregadas) para calcular indicadores de
+            confianza en CHAMBA SHIELD.
+          </li>
+        </ul>
+        <p>
+          CHAMBA <strong>no</strong> solicita contraseñas de redes sociales, <strong>no</strong> accede
+          a cuentas privadas ni mensajes privados, y <strong>no</strong> realiza scraping.
+        </p>
+
+        <h2>3. Uso de los datos</h2>
+        <ul>
+          <li>Clasificar solicitudes públicas de diseño gráfico y evitar duplicados en el panel local.</li>
+          <li>Detectar señales de fraude (como cobros anticipados al diseñador o enlaces sospechosos) para bloquear acciones riesgosas.</li>
+          <li>Preparar borradores orientativos sujetos siempre a revisión y envío manual por parte del usuario.</li>
+          <li>Registrar un historial local de contactos únicamente para evitar contactar dos veces a la misma persona por error.</li>
+        </ul>
+        <p>
+          Los datos <strong>nunca</strong> se venden, alquilan, ceden ni transfieren a terceros ni se
+          utilizan para publicidad, perfilado comercial o envío masivo no solicitado.
+        </p>
+
+        <h2>4. Retención y purga automática acotada</h2>
+        <p>CHAMBA no conserva indefinidamente datos de terceros y ejecuta purgas automáticas periódicas:</p>
+        <ul>
+          <li><strong>Oportunidades no guardadas (<code>new</code> o <code>discarded</code>):</strong> purga automática a los <strong>14 días</strong>.</li>
+          <li><strong>Oportunidades guardadas (<code>saved</code>):</strong> purga automática a los <strong>90 días</strong> si no pasan a seguimiento activo.</li>
+          <li><strong>Oportunidades contactadas o ganadas (<code>contacted</code>, <code>won</code>):</strong> el contenido de publicaciones de terceros y registros asociados se purgan automáticamente a los <strong>180 días</strong> (o antes mediante eliminación manual inmediata).</li>
+          <li><strong>Estados OAuth temporales:</strong> purga automática a las <strong>24 horas</strong>.</li>
+          <li><strong>Registros técnicos de cuota API:</strong> purga automática a los <strong>7 días</strong>.</li>
+          <li><strong>Registros técnicos de ejecución:</strong> purga automática a los <strong>30 días</strong>.</li>
+        </ul>
+
+        <h2>5. Seguridad de credenciales y almacenamiento</h2>
+        <ul>
+          <li>La base de datos local (SQLite) y las credenciales (<code>.env</code>) permanecen exclusivamente en el equipo local del operador.</li>
+          <li>Ningún secreto ni token OAuth se expone en el navegador, en sitios públicos ni en repositorios de código.</li>
+          <li>Los callbacks públicos de Meta validan firmas criptográficas <code>HMAC-SHA256</code> y jamás exponen rutas privadas ni bases de datos.</li>
+        </ul>
+
+        <h2>6. Revocación de permisos y eliminación de datos</h2>
+        <p>
+          Puedes revocar el acceso en cualquier momento desde
+          <strong>Threads → Configuración → Cuenta → Permisos de sitios web</strong> o solicitar la
+          eliminación de cualquier dato siguiendo nuestro
+          <a href="data-deletion.html" style="color: #8cc2ff">Procedimiento de Eliminación de Datos</a>.
+          Al recibir una solicitud firmada de Meta (Uninstall o Data Deletion), CHAMBA elimina el token
+          local y purga los registros asociados, devolviendo un código de confirmación verificable.
+        </p>
+      </article>
+
+      <article class="card" id="english-version">
+        <h1>Privacy Policy — CHAMBA (English)</h1>
+        <p class="muted">
+          Data Controller: <strong>Snow Creativo</strong> (Ricardo) ·
+          Contact: <a href="mailto:snowcreativo@gmail.com" style="color: #8cc2ff">snowcreativo@gmail.com</a>
+        </p>
+
+        <h2>1. Overview</h2>
+        <p>
+          <strong>CHAMBA</strong> is a personal productivity, social-listening, and anti-fraud
+          workspace operated by <strong>Snow Creativo</strong>. Using only the official
+          <strong>Meta Threads API</strong> with explicit OAuth 2.0 user consent, CHAMBA helps the
+          authenticated graphic designer review public Threads posts openly requesting graphic design
+          services, flag advance-fee scams via <strong>CHAMBA SHIELD</strong>, and manage every
+          response strictly manually.
+        </p>
+
+        <h2>2. Data Accessed via Meta Threads API</h2>
+        <ul>
+          <li><strong><code>threads_basic</code>:</strong> authenticated user ID, username, display name, public bio, and profile picture URL.</li>
+          <li><strong><code>threads_keyword_search</code>:</strong> public post text, timestamp, media type, permalink, and public author username for posts matching user-configured design keywords.</li>
+          <li><strong><code>threads_profile_discovery</code>:</strong> public profile metadata returned by Meta for eligible public accounts (username, public bio, verification status, and aggregate public metrics) solely to compute anti-fraud trust signals in CHAMBA SHIELD.</li>
+        </ul>
+        <p>
+          CHAMBA never requests social media passwords, never accesses private messages or private
+          accounts, performs zero scraping, and never sends automated messages or comments.
+        </p>
+
+        <h2>3. How Data Is Used</h2>
+        <ul>
+          <li>Display relevant public design requests and prevent duplicate review inside the user's local workspace.</li>
+          <li>Identify fraud indicators (such as upfront-fee requests or suspicious links) and block risky actions.</li>
+          <li>Prepare human-reviewed message drafts for strictly manual outreach only when appropriate.</li>
+          <li>Prevent accidental duplicate outreach to the same person across channels.</li>
+        </ul>
+        <p>
+          CHAMBA never sells, rents, shares, or redistributes user data to third parties and does not
+          build third-party marketing databases.
+        </p>
+
+        <h2>4. Data Retention &amp; Automatic Purge</h2>
+        <ul>
+          <li><strong>Unsaved opportunities (<code>new</code> or <code>discarded</code>):</strong> automatically purged after <strong>14 days</strong>.</li>
+          <li><strong>Saved opportunities (<code>saved</code>):</strong> automatically purged after <strong>90 days</strong>.</li>
+          <li><strong>Contacted or won opportunities (<code>contacted</code>, <code>won</code>):</strong> third-party post data and associated records are automatically purged after <strong>180 days</strong> (or immediately upon manual deletion).</li>
+          <li><strong>Temporary OAuth states:</strong> purged automatically after <strong>24 hours</strong>.</li>
+          <li><strong>API rate-limit logs:</strong> purged automatically after <strong>7 days</strong>.</li>
+          <li><strong>Technical run logs:</strong> purged automatically after <strong>30 days</strong>.</li>
+        </ul>
+
+        <h2>5. Security &amp; Data Deletion</h2>
+        <p>
+          Tokens and secrets are stored strictly server-side (<code>.env</code>) and never exposed to
+          the browser or public repositories. CHAMBA implements Meta's official
+          <code>HMAC-SHA256</code>-verified Uninstall and Data Deletion callbacks (which immediately
+          revoke local tokens and remove associated data, even if received while the local computer is
+          offline via queued synchronization) as well as manual email deletion requests at
+          <a href="mailto:snowcreativo@gmail.com" style="color: #8cc2ff">snowcreativo@gmail.com</a>.
+          See full instructions on our
+          <a href="data-deletion.html" style="color: #8cc2ff">Data Deletion Page</a>.
+        </p>
+      </article>
+
+      <footer>
+        <p>CHAMBA · Snow Creativo · <a href="index.html" style="color: #8cc2ff">Volver al inicio</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

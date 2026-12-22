@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eliminación de Datos / Data Deletion — CHAMBA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a class="brand" href="index.html"><span>CHAMBA</span> · Snow Creativo</a>
+        <nav>
+          <a href="index.html">Inicio</a>
+          <a href="privacy.html">Política de Privacidad / Privacy Policy</a>
+          <a class="active" href="data-deletion.html">Eliminación de Datos / Data Deletion</a>
+        </nav>
+      </header>
+
+      <article class="card">
+        <h1>Procedimiento de Eliminación de Datos — CHAMBA</h1>
+        <p class="muted">
+          Cumplimiento oficial con Meta Threads API · Contacto:
+          <a href="mailto:snowcreativo@gmail.com" style="color: #8cc2ff">snowcreativo@gmail.com</a>
+        </p>
+
+        <h2>Opción 1: Revocación y eliminación automática desde Threads / Meta</h2>
+        <ol>
+          <li>Abre tu cuenta de <strong>Threads</strong> y ve a <strong>Configuración → Cuenta → Permisos de sitios web</strong>.</li>
+          <li>Localiza <strong>CHAMBA</strong> y selecciona <strong>Eliminar / Revocar acceso</strong> (o solicita la eliminación de datos desde el panel de Meta).</li>
+          <li>
+            Meta enviará automáticamente una solicitud firmada (<code>signed_request</code> con
+            <code>HMAC-SHA256</code>) a los callbacks oficiales de CHAMBA.
+          </li>
+          <li>
+            CHAMBA verifica la firma criptográfica, revoca cualquier token de acceso local, elimina los
+            registros asociados y devuelve un <strong>código de confirmación</strong> junto con una URL
+            para verificar el estado de la solicitud.
+          </li>
+          <li>
+            Si el equipo local del operador se encuentra apagado en ese instante, nuestro servicio de
+            callbacks HTTPS registra de forma segura la solicitud y el backend local la ejecuta y
+            confirma automáticamente al reconectarse.
+          </li>
+        </ol>
+
+        <h2>Opción 2: Solicitud directa por correo electrónico</h2>
+        <ol>
+          <li>
+            Envía un correo a
+            <a href="mailto:snowcreativo@gmail.com" style="color: #8cc2ff">snowcreativo@gmail.com</a>
+            con el asunto: <code>Solicitud de eliminación de datos - CHAMBA</code>.
+          </li>
+          <li>Indica el nombre de usuario público de Threads (<code>@usuario</code>) cuyos datos deseas eliminar.</li>
+          <li>
+            En un plazo máximo de <strong>72 horas</strong> se eliminarán permanentemente todas las
+            oportunidades, notificaciones y registros locales asociados al usuario indicado, y
+            recibirás confirmación por correo.
+          </li>
+        </ol>
+
+        <h2>Purga automática preventiva</h2>
+        <p>
+          Adicionalmente, CHAMBA purga automáticamente las oportunidades no guardadas a los
+          <strong>14 días</strong>, las guardadas a los <strong>90 días</strong> y cualquier registro
+          de terceros en seguimiento o ganado como máximo a los <strong>180 días</strong>.
+        </p>
+      </article>
+
+      <article class="card">
+        <h1>Data Deletion Instructions (English)</h1>
+        <h2>Option 1: Automated Removal via Threads / Meta</h2>
+        <ol>
+          <li>Go to <strong>Threads → Settings → Account → Website Permissions</strong>.</li>
+          <li>Select <strong>CHAMBA</strong> and remove/revoke app access or submit a Data Deletion request through Meta.</li>
+          <li>
+            Meta sends an <code>HMAC-SHA256</code> signed request to CHAMBA's official Delete Callback
+            URL. CHAMBA verifies the signature, revokes any stored access token, purges associated local
+            records, and returns a verifiable <code>confirmation_code</code> and status tracking URL.
+          </li>
+        </ol>
+
+        <h2>Option 2: Direct Email Request</h2>
+        <p>
+          Email <a href="mailto:snowcreativo@gmail.com" style="color: #8cc2ff">snowcreativo@gmail.com</a>
+          with subject <code>Data Deletion Request - CHAMBA</code> and include your Threads username.
+          All associated local records will be permanently deleted and confirmed within <strong>72 hours</strong>.
+        </p>
+      </article>
+
+      <footer>
+        <p>CHAMBA · Snow Creativo · <a href="privacy.html" style="color: #8cc2ff">Política de Privacidad</a></p>
+      </footer>
+    </div>
+  </body>
+</html>
